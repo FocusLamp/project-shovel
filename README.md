@@ -1,1 +1,1 @@
-nuh uh
+kirk yourslf
